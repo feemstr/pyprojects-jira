@@ -85,7 +85,7 @@ pytest==6.2.4
     #   pytest-sugar
     #   pytest-timeout
     #   pytest-xdist
-pyyaml==5.4.1
+pyyaml==6.0.5
     # via
     #   -r test-requirements.in
     #   pre-commit
